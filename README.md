@@ -11,9 +11,6 @@ I'm a junior systems engineer at a managed service provider. I run client infras
 |---|---|---|
 | [Landing Report for X-Plane 12](https://github.com/kendrick-keits/xplane-landing-report) | Grades every touchdown on landing rate, peak G, bounces and more, with limits that change by aircraft | Python, XPPython3 |
 | [UPT Job Watcher](https://github.com/kendrick-keits/upt-tracker) | Checks for new military pilot training postings every 3 hours, sends phone alerts and publishes a web page | Python, GitHub Actions, GitHub Pages |
-| FlightLog | Pilot logbook app for Android with METAR weather | Kotlin, Jetpack Compose, Room |
-| AirTrack | Desktop app that tracks maintenance inspections for small aviation fleets | Python, Tkinter, SQLite |
-| [Weather Web App](https://github.com/kendrick-keits/weather-web-app) | Looks up current weather by city | HTML, CSS, JavaScript |
 
 ## Skills
 
