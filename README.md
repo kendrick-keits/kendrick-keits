@@ -1,6 +1,6 @@
 # Hi, I'm Kendrick 👋
 
-I'm a junior systems engineer at a managed service provider. I run client infrastructure by day, and build aviation tools and a home lab the rest of the time.
+I'm a systems engineer at a managed service provider. I run client infrastructure by day, and build aviation tools and a home lab the rest of the time.
 
 - 💻 [Portfolio](https://kendrick4theworld.webflow.io)
 - 💼 [LinkedIn](https://www.linkedin.com/in/kendrick-keits-997362198/)
